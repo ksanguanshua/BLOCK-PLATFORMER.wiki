@@ -7,3 +7,8 @@ I had a lot of issues with implementing the tongue, and the lerp. I wanted the t
 In the future, I want to add more mechanics to the tongue. I want to make it so that the tongue will pull the player to the box when the box is too heavy or it has something on top of it. It could make for more interesting gameplay. I also wanted to maybe make grappling hook mechanics with the tongue, allowing the player to swing across the room. This could be cool for an upgrade with the little shop areas and would make the gameplay more complex and nuanced.
 
 Overall, good week :D.
+
+Pair programming:
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/0c7c7c30-6a84-4ceb-94f4-e6163c272832" />
+
+I was the driver, and Ping helped guide me through her Player Controller script. I was able to implement some of the player control she had into the tongue script in order to work with my tongue mechanics. I later modified it so it could work perfectly with some of Pings methods!
