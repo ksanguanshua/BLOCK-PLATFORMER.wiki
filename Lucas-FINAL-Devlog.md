@@ -1,0 +1,10 @@
+For the final release, there are mainly bug fixes and additions to the game from milestone 3
+I reworked the UI a bit to make it work with arrow keys or WASD and enter in order to navigate and select buttons in menus. This had a problem where it would cycle to the offscreen pause menu which I fixed by using explicit button movements when using the arrow keys.
+We also added levels 3 and 4.
+These are basic level layouts that introduce more blocks in them. Level 3 has weird winding pipes with the stopping block which can make movement annoying if you don't have the proper organization. Level 4 is just a large level with all of the blocks in it. A sort of final challenge.
+I almost forgot to mention. We added a break room. This area is a mini hub world where the player can explore and find different upgrade for the player. Using money from completing shifts, the player is able to purchase upgrades for many aspects of their movement and abilities. There is a total of 10 different upgrades, that are scattered and even hidden throughout the break room. 
+We decided to add this in as the base game lacked some serious progression. Now the player actually has something to work toward.
+For this part I mainly worked on the art aspects of the upgrades. I made more background objects for the break room to give it a good office feel, and went through iterations of upgrade images to make sure that the images properly displayed what it was upgrading.
+Overall, this game was a blast to make. I liked that we placed a greater focus on the juice and feel of the game instead of going for a very colorful and complicated artstyle. Using this 1-Bit palette (borrowed from Minit) was a super great idea that helped limit our scope and make animating and drawing for the game much faster and easier. Its gives the game and aesthetic with very minimal work, and it gave us more time to make everything really polished, like having UI animations when the UI opens or closes, and giving close attention to the player and the movement. Super fun, would continue with project beyond class!
+
+Itch link: https://pennipop.itch.io/tonguetoss
